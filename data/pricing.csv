@@ -1,0 +1,4 @@
+Vehicle,Base_Fare,Per_KM_Rate,Minimum_Fare
+Bike,20,8,30
+Auto,30,12,50
+Cab,50,15,80
